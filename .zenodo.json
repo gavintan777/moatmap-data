@@ -1,0 +1,31 @@
+{
+  "title": "MoatMap open data: decile tracker and monthly Best Stocks lists",
+  "upload_type": "dataset",
+  "description": "Open data from MoatMap (https://moatmap.ai): out-of-sample monthly decile returns for a Quality, Value and Momentum stock score, published as they occur and never restated; the monthly Best Stocks lists by country; and the list of covered companies. CSV files with a datapackage.json. For research and education, not financial advice.",
+  "creators": [
+    {
+      "name": "Tan, Gavin",
+      "affiliation": "MoatMap"
+    },
+    {
+      "name": "MoatMap"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "factor investing",
+    "quality",
+    "value",
+    "momentum",
+    "stock ranking",
+    "out-of-sample"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://moatmap.ai/decile-tracker",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
