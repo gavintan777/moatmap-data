@@ -8,6 +8,7 @@ authors:
     affiliation: "MoatMap"
   - name: "MoatMap"
     website: "https://moatmap.ai"
+doi: "10.5281/zenodo.24649511"
 url: "https://moatmap.ai"
 repository-code: "https://github.com/gavintan777/moatmap-data"
 license: CC-BY-4.0
