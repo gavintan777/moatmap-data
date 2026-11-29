@@ -3,9 +3,13 @@ message: "If you use this data, please cite it as below."
 title: "MoatMap open data: decile tracker and monthly Best Stocks lists"
 type: dataset
 authors:
+  - family-names: "Tan"
+    given-names: "Gavin"
+    affiliation: "MoatMap"
   - name: "MoatMap"
     website: "https://moatmap.ai"
 url: "https://moatmap.ai"
+repository-code: "https://github.com/gavintan777/moatmap-data"
 license: CC-BY-4.0
 keywords:
   - factor investing
