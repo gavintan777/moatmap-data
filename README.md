@@ -102,6 +102,6 @@ A GitHub Action (`.github/workflows/update.yml`) runs `scripts/update.py` every 
 
 ## Licence and citation
 
-The data is released under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Use it for anything, including commercially, as long as you credit **MoatMap (moatmap.ai)** with a link. See `CITATION.cff` for a citation.
+The data is released under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Use it for anything, including commercially, as long as you credit **MoatMap (https://moatmap.ai)** with a link and say if you changed the data. The full licence text is in `LICENSE`; see `CITATION.cff` for a citation.
 
 No warranty: the scores rest on company filings and market data that can be wrong or late. Check anything you rely on at the source.
